@@ -1,2 +1,1 @@
-# IBM-DATA-SCIENCE---JOURNEY-
-​"A professional log and portfolio for my IBM Data Science journey, focusing on M&amp;E and Generative AI solutions for the NGO sector in Cambodia."
+​"Status: Pre-course setup complete. I have initialized my workspace and I am ready to begin the IBM Data Science Professional Certificate on January 20th!"
